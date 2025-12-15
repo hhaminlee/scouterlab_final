@@ -1,0 +1,72 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+*.env
+
+# Security
+*.pem
+*.key
+*.pub
+id_rsa
+id_rsa.pub
+known_hosts
+
+# Build artifacts
+dist/
+build/
+.next/
+*.egg-info/
+
+# Uploads and temporary files
+uploads/
+temp/
+tmp/
+
+# Database
+*.db
+*.sqlite
+
+# Cache
+.cache/
+*.cache
+
+# Coverage
+coverage/
+.coverage
+.pytest_cache/
+
+# Docker
+.dockerignore
+
+# Redis data
+dump.rdb

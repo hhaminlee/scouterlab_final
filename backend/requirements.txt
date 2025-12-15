@@ -1,0 +1,35 @@
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+websockets>=12.0
+
+# PDF Processing
+pypdf>=4.0.0
+
+# LangChain & AI
+langchain>=0.3.0
+langchain-community>=0.3.0
+langchain-core>=0.3.0
+langchain-ollama>=0.3.0
+langchain-text-splitters>=0.3.0
+
+# Vector Store
+faiss-cpu>=1.8.0
+
+# Database & Cache
+redis>=5.0.0
+
+# HTTP & Async
+httpx>=0.25.0
+aiofiles>=23.0.0
+
+# Validation & Models
+pydantic>=2.7.4
+pydantic-settings>=2.1.0
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+
+# Development
+python-dotenv>=1.0.0
