@@ -6,23 +6,19 @@ Scouterlab V2는 사용자가 PDF 문서를 업로드하고 대화형 인터페�
 
 ### 메인 화면 & 모델 선택
 <!-- 메인 화면과 모델 선택 기능을 보여줍니다 -->
-````carousel
 ![메인 화면](assets/home_page.png)
-<!-- slide -->
+<br/>
 ![모델 선택](assets/model_selection.png)
-````
 
 ### 채팅 인터페이스 (질문 및 답변)
 <!-- 채팅 흐름을 보여줍니다: 입력 -> 질문 -> 답변 -->
-````carousel
 ![채팅 입력](assets/chat_prompt.png)
-<!-- slide -->
+<br/>
 ![질문 전송](assets/chat_question.png)
-<!-- slide -->
+<br/>
 ![분석 중](assets/chat_analysis.png)
-<!-- slide -->
+<br/>
 ![AI 답변](assets/chat_answer.png)
-````
 
 ## 🚀 주요 기능
 
